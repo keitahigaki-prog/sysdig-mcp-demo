@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "sysdig": {
+      "command": "docker",
+      "args": [
+        "run", "--rm", "-i",
+        "-e", "SYSDIG_MCP_API_HOST=${SYSDIG_MCP_API_HOST}",
+        "-e", "SYSDIG_MCP_API_SECURE_TOKEN=${SYSDIG_MCP_API_TOKEN}",
+        "-e", "SYSDIG_MCP_TRANSPORT=stdio",
+        "ghcr.io/sysdiglabs/sysdig-mcp-server:latest"
+      ]
+    }
+  }
+}
